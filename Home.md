@@ -21,7 +21,13 @@ Welcome to the berlin_hackathon wiki!
 |18|驚く|体をそらして驚く|
 |19|ぽんと手をたたく|なるほどのポーズ　ポンと手をたたく|
 
-# 通常行動リスト
+# 音声データリスト
+
+|音声データID|名前|
+|:---|:---|
+|147|イライラするなぁ|
+|162|楽しみだね|
+|208|つまんな～い|
 
 # アクションリスト
 
@@ -29,21 +35,19 @@ Welcome to the berlin_hackathon wiki!
 
 `LookAt(Camera)|Regular(15)`
 
-|種類|記述|備考|実装|
-|:---|:---|:---|:---|
-|通常行動|Regular(id)||済|
-|移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [Object,CameraFrontBustup,CameraFrontBody,CameraOut]が可能|済|
-|相対移動|RelativeMove(向きタイプ, 移動量)|向きタイプ指定:[Forward,Back,Left,Right] 移動量は1がキャラ分くらいで float 指定||
-|指差し|PointAt(ターゲットの指定)|ターゲットの指定:[Object,Camera]||
-|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Object,Camera,CameraInvert](180度移譲の振り向きは未)|済|
-|注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Object,Camera], 動かす領域:[Body,Head,Eye]|済|
-|表情|Facial(faceId, 90, 5000)|ブレンド量は0-100 時間はミリ秒||
-|情動値変化|EmotionChange(Happiness,30)||済|
-|サブトリガー開始|SubTriggerStart(id)||済|
-|サブトリガー停止|SubTriggerStop(id)||済|
-|モードチェンジ|ModeChange(Question, id)|質問モード以外は引数はひとつのみ|済|
-|行動キュークリア|QueueClear()||済|
-|ワーキングメモリピックアップ|MemoryPickup()|||
+|種類|記述|備考|
+|:---|:---|:---|
+|音声|Speech(id or string)|id:指定IDの音声データとセリフテキスト、string:セリフテキストの指定|
+|移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [Object,CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
+|相対移動|RelativeMove(向きタイプ, 移動量)|向きタイプ指定:[Forward,Back,Left,Right] 移動量は1がキャラ分くらいで float 指定|
+|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Object,Camera,CameraInvert](180度移譲の振り向きは未)|
+|注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Object,Camera], 動かす領域:[Body,Head,Eye]|
+|表情|Facial(faceId, 90, 5000)|ブレンド量は0-100 時間はミリ秒|
+|情動値変化|EmotionChange(Happiness,30)||
+|サブトリガー開始|SubTriggerStart(id)||
+|サブトリガー停止|SubTriggerStop(id)||
+|モードチェンジ|ModeChange(Question, id)|質問モード以外は引数はひとつのみ|
+|行動キュークリア|QueueClear()||
 
 
 # アクションのオプションのリスト
