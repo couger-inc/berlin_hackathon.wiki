@@ -296,6 +296,8 @@ Welcome to the berlin_hackathon wiki!
 
 # 物体認識リスト
 
+|ID|物体ラベル|
+|:---|:---|
 |1|person|
 |2|bicycle|
 |3|car|
