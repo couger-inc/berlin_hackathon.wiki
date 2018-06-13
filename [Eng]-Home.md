@@ -3,7 +3,7 @@ Welcome to the berlin_hackathon wiki!
 # Motion List
 
 |Motion ID|Name|Desc|
-|: - - - - - - - - - - - - |
+|:---|:---|:---|
 | 1 | Run | Not a full-blown run, but a runaway gimmicky. Somewhat feminine way of running like arms enter inside |
 | 2 | walk | face forward and walk normally |
 | 3 | Hands up in front | Basic standing pose. Deliver a relaxed atmosphere |
@@ -295,3 +295,4 @@ Facial | Facial (faceId, 90, 5000) | Blend amount is 0 to 100 hours is milliseco
 # List of action options
 
 # Object recognition list
+
