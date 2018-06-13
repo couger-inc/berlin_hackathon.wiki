@@ -25,8 +25,8 @@ Welcome to the berlin_hackathon wiki!
 
 `Voice_xxx.mp3`
 
-| Voice data ID | name |
-|: - ー ー |: - ー ー |
+|Audio data ID|Name|
+|:---|:---|
 | 2 | Nice to meet you |
 | 11 | Please wait a moment |
 | 20 | I want you to come closer to me |
