@@ -4,22 +4,22 @@ Welcome to the berlin_hackathon wiki!
 
 |Motion ID|Name|Desc|
 |:---|:---|:---|
-| 1 | Run | Not a full-blown run, but a runaway gimmicky. Somewhat feminine way of running like arms enter inside |
-| 2 | walk | face forward and walk normally |
-| 3 | Hands up in front | Basic standing pose. Deliver a relaxed atmosphere |
+| 1 | Run | Not a full-blown run, but a run gimmicky. Somewhat feminine way of running like arms enter inside |
+| 2 | Walk | face forward and walk normally |
+| 3 | Hands up in front | Basic standing pose. Deliver a relaxed atmosphere. |
 | 4 | Standing behind | Basic posture of posture posing |
-| 6 | Fing your finger | Points to a distance. It also serves as an angry pose |
-| 7 | turn around (left) | look like turning back from being voiced from behind |
-| 8 | turn around (right) | inverted version of 7 |
-| 9 | hit the waist | somewhat intimidating posture posing troubles, discontent |
-| 12 | Waving your hands | Waving your hands slightly with under the face |
+| 6 | Point her finger | Points to a distance. It also serves as an angry pose |
+| 7 | Turn around (left) | Look like turning back from being voiced from behind |
+| 8 | Turn around (right) | Inverted version of ID 7 |
+| 9 | Hit the waist | Somewhat intimidating posture posing (troubles, discontent) |
+| 12 | Waving her hands | Waving her hands slightly with under the face |
 | 13 | Attach hand to chin | Troubles placing hand on chin |
-| 14 | Apply hands to the face | Apply your hands to both cheeks to shine |
-| 15 | shooting (continuous pose) | motion with multiple pauses |
-| 16 | Shooting (Cheerful pose 1) | Pleasant pose |
-| 17 | shooting (heart) | making heart mark by hand |
-| 18 | surprised | surprise by distracting your body |
-| 19 | clap hands | knock out with a certain pose pon |
+| 14 | Apply hands to the face | Apply her hands to both cheeks to being shy |
+| 15 | Photo shooting (continuous pose) | motion with multiple pauses |
+| 16 | Photo shooting (Cheerful pose 1) | Pleasant pose |
+| 17 | Photo shooting (heart) | making heart mark by hand |
+| 18 | Surprised | Surprise by distracting her body |
+| 19 | Tapping her hands | Showing that she made herself understood |
 
 # Audio data list
 
