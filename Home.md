@@ -1,298 +1,298 @@
 Welcome to the berlin_hackathon wiki!
 
-# Motion List
+# モーションリスト
 
-|Motion ID|Name|Desc|
+|モーションID|名前|説明|
 |:---|:---|:---|
-| 1 | Run | Not a full-blown run, but a run gimmicky. Somewhat feminine way of running like arms enter inside |
-| 2 | Walk | Face forward and walk normally |
-| 3 | Hands up in front | Basic standing pose. Deliver a relaxed atmosphere. |
-| 4 | Standing behind | Basic posture of posture posing |
-| 6 | Point her finger | Points to a distance. It also serves as an angry pose |
-| 7 | Turn around (left) | Look like turning back from being voiced from behind |
-| 8 | Turn around (right) | Inverted version of ID 7 |
-| 9 | Hit the waist | Somewhat intimidating posture posing (troubles, discontent) |
-| 12 | Waving her hands | Waving her hands slightly with under the face |
-| 13 | Attach hand to chin | Troubles placing hand on chin |
-| 14 | Apply hands to the face | Apply her hands to both cheeks to being shy |
-| 15 | Photo shooting (continuous pose) | Motion with multiple pauses |
-| 16 | Photo shooting (Cheerful pose 1) | Pleasant pose |
-| 17 | Photo shooting (heart) | Making heart gesture by hands |
-| 18 | Surprised | Surprise by distracting her body |
-| 19 | Tapping her hands | Showing that she made herself understood |
+|1|走る|全力走りではなく、駆け寄るような小走り。腕が内側に入るようなやや女性らしい走り方|
+|2|歩く|前を向いて普通に歩く|
+|3|前で手を組む|ベーシックな立ちポーズ。リラックスした雰囲気を出す|
+|4|後ろ手に立つ|ベーシックな立ちポーズの後ろ姿版|
+|6|指をさす|遠くを指さす。怒るのポーズも兼ねる|
+|7|振り向く（左）|後ろから声をかけられて振り向くようなイメージ|
+|8|振り向く（右）|7の反転させたもの|
+|9|腰に手を当てる|困る、不満などのやや威圧感ある立ちポーズ|
+|12|手を振る|顔下くらいで小さめに手を振る　|
+|13|顎に手を添える|顎に手をあてて悩む|
+|14|顔に手をあてる|両頬に手をあてて照れる|
+|15|撮影（連続ポーズ）|複数のポーズが連続するモーション|
+|16|撮影（快活なポーズ１）|快活そうなポーズ|
+|17|撮影（ハート）|手でハートマークを作る|
+|18|驚く|体をそらして驚く|
+|19|ぽんと手をたたく|なるほどのポーズ　ポンと手をたたく|
 
-# Audio data list
+# 音声データリスト
 
 `Voice_xxx.mp3`
 
-|Audio data ID|Name|
+|音声データID|名前|
 |:---|:---|
-| 2 | Nice to meet you |
-| 11 | Please wait a moment |
-| 20 | I want you to come closer to me |
-| 21 | It's too far! |
-| 23 | Look here! |
-| 24 | Ah! |
-| 25 | Look at that! |
-| 26 | There is something over there |
-| 27 | See it! |
-| 29 | I can not see it well |
-| 30 | There are various things! |
-| 31 | I do want to ride it |
-| 32 | There are plenty of living things |
-| 33 | It's a fancy tableware I do want that too |
-| 34 | It looks delicious! I feel hungry |
-| 35 | I want to move my body when I see it |
-| 36 | You will want it when you are seeing miscellaneous goods |
-| 37 | It's a nice clothes! |
-| 38 | It seems to be useful, I want them in my room too |
-| 39 | I saw it for the first time - |
-| 40 | Is not it rare that I do not see much? | 
-| 41 | What are you doing? |
-| 42 | It's an Umbrella! |
-| 43 | It's a Bag! |
-| 44 | It's a tie! |
-| 45 | Is it a suitcase? |
-| 46 | It's a bottle! |
-| 47 | It's a chair |
-| 48 | It's a table | 
-| 49 | It's TV |
-| 50 | It's a Mobile phone! |
-| 51 | It's a book! |
-| 52 | Please talk after me |
-| 53 | Yes |
-| 54 | It's Me! |
-| 55 | I heard you perfectly |
-| 56 | I can not catch it |
-| 57 | I want you to say it again |
-| 58 | I do not understand well... |
-| 59 | I do not know | 
-| 60 | Woohoo! |
-| 61 | See you again |
-| 62 | Good morning! |
-| 63 | Hello! |
-| 64 | Hey |
-| 65 | You are |
-| 66 | You are |
-| 67 | Yeah |
-| 68 | I got it.
-| 69 | No, it's okay |
-| 70 | I do not care | 
-| 71 | Easy |
-| 72 | I guess we have no choice |
-| 73 | This time only |
-| 74 | I see,
-| 75 | What is it? |
-| 76 | What? |
-| 77 | Is that so? | 
-| 78 | Well ... |
-| 79 | See you next time |
-| 80 | Well ...... |
-| 81 | I will forgive you! |
-| 82 | It can not be helped |
-| 83 | I will not forgive you! |
-| 84 | What should I do ... |
-| 85 | It's cold. | 
-| 86 | Woa!|
-| 87 | Hehe |
-| 88 | Ugh |
-| 89 | gulp (squeeze your nose) |
-| 90 | boohoo |
-| 91 | |
-| 92 | cash |
-| 93 | Kya |
-| 94 | Mutsu |
-| 95 | Breathing sound |
-| 96 | |
-| 97 | Breathing sound |
-| 98 | Woa |
-| 99 | Wow! |
-| 100 | Wow! |
-| 101 | Wow! |
-| 102 | breathing sound |
-| 103 | |
-| 104 | |
-| 105 | No! |
-| 106 | Nooooooooo! |
-| 107 | |
-| 108 | |
-| 109 | Huh |
-| 110 | Huh? |
-| 111 | What? |
-| 112 | Well... |
-| 113 | Uhhhh... |
-| 114 | Haha |
-| 115 | Hahaha |
-| 116 | Ah ... |
-| 117 | Wow! |
-| 118 | Oh ... |
-| 119 | |
-| 120 | |
-| 121 | |
-| 122 | |
-| 123 | |
-| 124 | |
-| 125 | |
-| 126 | |
-| 127 | |
-| 128 | |
-| 129 | |
-| 130 | |
-| 131 | |
-| 132 | |
-| 133 | |
-| 134 | |
-| 135 | Ha |
-| 136 | |
-| 137 | |
-| 138 | |
-| 139 | Ha ... | 
-| 140 | Breathing |
-| 141 | What? |
-| 142 | I'm happy |
-| 143 | Yeah |
-| 144 | It is sad |
-| 145 | Scary! |
-| 146 | I am angry |
-| 147 | I am irritated |
-| 148 | I am not good at it |
-| 149 | I hate it ... |
-| 150 | I was surprised! |
-| 151 | It is interesting, is not it? | 
-| 152 | It is cute |
-| 153 | I love you |
-| 154 | It was saved! | 
-| 155 | Congratulations! |
-| 156 | Great! |
-| 157 | Awesome! |
-| 158 | It's embarrassing! | 
-| 159 | It's embarrassing |
-| 160 | |
-| 161 | I expect it! |
-| 162 | I'm looking forward to it |
-| 163 | Please! |
-| 164 | It is exciting! |
-| 165 | I'm excited! |
-| 166 | It was good! |
-| 167 | It was fun! |
-| 168 | Is not that stupid? |
-| 169 | Is that so? |
-| 170 | Hey ー |
-| 171 | |
-| 172 | |
-| 173 | I am interested! |
-| 174 | It will be fun! |
-| 175 | Tell me ~! |
-| 176 | You are right! |
-| 177 | It's awesome! |
-| 178 | I hope so! |
-| 179 | I will do my best! |
-| 180 | I believe it |
-| 181 | I'm counting on you |
-| 182 | Always thank you |
-| 183 | I myself ... |
-| 184 | Impossible ... |
-| 185 | I can not do it anymore |
-| 186 | It's embarrassing! | 
-| 187 | Are you sad? | 
-| 188 | Yes, yeah |
-| 189 | That's right |
-| 190 | I am anxious |
-| 191 | Are you all right? |
-| 192 | Are you OK? |
-| 193 | It is frustrating |
-| 194 | It is mortifying |
-| 195 | Sloppy! |
-| 196 | I feel lonely |
-| 197 | I'm sorry |
-| 198 | It's my fault |
-| 199 | I'm disappointed... |
-| 200 | no way ... |
-| 201 | Why ... |
-| 202 | It's painful |
-| 203 | It hurts ... |
-| 204 | It is dangerous |
-| 205 | Please be careful! |
-| 206 | I can not forgive ... |
-| 207 | I got tired |
-| 208 | Boring... |
-| 209 | I can not accept it |
-| 210 | Funny! |
-| 211 | Really? |
-| 212 | Is that so? |
-| 213 | Waiting for you |
-| 214 | But refuse! |
-| 215 | Huhu |
-| 216 | What? |
-| 219 | It's embarrassing so next time |
-| 220 | Do you say such a thing? |
-| 223 | Huhu. Let's turn on the TV |
-| 224 | ha ha |
-| 225 | What? |
-| 226 | What happened? |
-| 227 | What is it? |
-| 228 | and so on? |
-| 229 | Ah! There is someone there |
-| 230 | I also enjoyed it. See you again.
-| 231 | Thank you. See you again. |
-| 232 | Please take care of me today |
-| 233 | Huhu |
-| 234 | It's still night time |
-| 235 | It's already nighttime |
-| 236 | It's already noon |
-| 237 | It's still noon |
-| 238 | It's already morning |
-| 239 | It's still morning |
-| 240 | Well, what blood type do you think? |
-| 241 | |
-| 242 | Do I look tidy? |
-| 243 | What? Do I look I am selfish? |
-| 244 | Do I look I am easy going? |
-| 245 | What? Why? |
-| 246 | What? Ok |
-| 247 | I do not care | 
-| 249 | Looks like this? |
-| 250 | I guess it can not be helped |
-| 251 | What is he doing? |
-| 253 | It's the lowest |
-| 254 | Stop it! |
-| 255 | Good evening |
-| 259 | It's a secret! |
-| 260 | DOSUKOI! |
-| 262 | Good |
-| 263 | I can not do it |
-| 264 | That's not true
-| 265 | It's Monday |
-| 266 | It's Tuesday |
-| 267 | It's Wednesday |
-| 268 | It's Thursday |
-| 269 | It's Friday |
-| 270 | It's Saturday,
-| 271 | It's Sunday |
-| 272 | You can drink a bottle of drinks,
+|2|よろしくね|
+|11|ちょっと待っててね|
+|20|もっと近くにきてほしいな|
+|21|遠いよぉ|
+|23|こっち見て！|
+|24|あーっ！|
+|25|あれ見て！|
+|26|あそこに何かある|
+|27|見てみて！|
+|29|よく見えないなぁ|
+|30|色々なものがあるねー！|
+|31|乗ってみたいなー|
+|32|沢山の生き物がいるね|
+|33|おしゃれな食器だね　私もほしいなー|
+|34|美味しそう！お腹がすいてきちゃうなー|
+|35|見ていると体を動かしたくなってきちゃう|
+|36|雑貨って見てるとほしくなっちゃうよね|
+|37|素敵な服だね！|
+|38|便利そうだなー私の部屋にもほしいなぁ|
+|39|はじめて見たー|
+|40|めずらしいのかな　あまり見ないよねー|
+|41|何をしているのかな？|
+|42|傘だ|
+|43|鞄だ～|
+|44|ネクタイだ～|
+|45|スーツケースかな？|
+|46|ボトルだー！|
+|47|椅子だねー|
+|48|テーブルだねー|
+|49|テレビだ|
+|50|携帯電話だ！|
+|51|本だ～|
+|52|この後に話してね|
+|53|はいっ|
+|54|私だー！|
+|55|ばっちり聞こえたよ|
+|56|聞き取れないよ|
+|57|もう一度言って欲しいな|
+|58|よくわからない…|
+|59|わからないよー|
+|60|やっほー|
+|61|またねー|
+|62|おはようー！|
+|63|こんにちは！|
+|64|ねーねー|
+|65|君は|
+|66|あなたは|
+|67|うん|
+|68|わかったよ|
+|69|いやだよー|
+|70|気が乗らないなぁ
+|71|かんたん|
+|72|しょうがないなー|
+|73|今回だけだよ|
+|74|なるほど|
+|75|なんだろう？|
+|76|あれ？|
+|77|そうかなぁ|
+|78|うーん…|
+|79|また今度ね|
+|80|まあ……|
+|81|許してあげる！|
+|82|しょうがないなー|
+|83|許さないんだからね！|
+|84|どうしよう…|
+|85|寒いよー|
+|86|ふふ|
+|87|えへへ|
+|88|ううっ|
+|89|ぐすっ（鼻をすする）|
+|90|うわーん|
+|91|ひっ|
+|92|きゃっ|
+|93|きゃああ|
+|94|むっ|
+|95|呼吸音|
+|96|うっ|
+|97|呼吸音|
+|98|わっ|
+|99|わっ！|
+|100|わぁ！|
+|101|わぁぁ～！|
+|102|呼吸音|
+|103|えっ|
+|104|やっ|
+|105|いやっ|
+|106|いやあああ|
+|107|ふぁ|
+|108|ひいぃぃ|
+|109|ふんっ|
+|110|は？|
+|111|はぁ？|
+|112|えっ…|
+|113|え～～～|
+|114|あはは|
+|115|はははは|
+|116|あー…|
+|117|うわー！|
+|118|ああ…|
+|119|はう…|
+|120|ふぅ|
+|121|ひいぃぃ|
+|122|んーっ|
+|123|はぁー…|
+|124|ふっ|
+|125|へぇ～|
+|126|へえぇぇ～～↑|
+|127|ふふん|
+|128|へへーん|
+|129|はぁ…|
+|130|うう…
+|131|ううっ
+|132|うわぁ
+|133|っつ
+|134|ぐぬぬ
+|135|はぁ
+|136|いたっ
+|137|っつ
+|138|ふわぁ（欠伸）
+|139|はぁー…
+|140|寝息
+|141|んん？
+|142|嬉しいな|
+|143|やったー|
+|144|悲しいよ|
+|145|怖い|
+|146|怒ってるんだからね|
+|147|イライラするなぁ|
+|148|苦手だな|
+|149|嫌いなんだ…|
+|150|びっくりしたー！|
+|151|面白いね|
+|152|可愛いなぁ|
+|153|大好き|
+|154|助かったよー|
+|155|おめでとう！|
+|156|すごいね！|
+|157|すごーい！|
+|158|恥ずかしいよー|
+|159|照れちゃうな|
+|160|そ、そんな|
+|161|期待しちゃう！|
+|162|楽しみだね|
+|163|おねがい！|
+|164|わくわく！|
+|165|わくわくしちゃう！|
+|166|よかったぁ！|
+|167|楽しかったぁ！|
+|168|馬鹿じゃないの？|
+|169|そう？|
+|170|へーーー|
+|171|ぷっ|
+|172|ぷぷぷ|
+|173|興味あるー！|
+|174|楽しそうっ！|
+|175|教えて～！|
+|176|さすがだねー！|
+|177|最高だよぉ…！|
+|178|いいなぁ！|
+|179|頑張るよ！|
+|180|信じてるよ|
+|181|頼りにしてるよ|
+|182|いつもありがとう|
+|183|私なんて…|
+|184|無理だよ…|
+|185|もうダメだぁ|
+|186|恥ずかしいよー|
+|187|哀しいよね|
+|188|うんうん|
+|189|そうだね|
+|190|不安だなぁ|
+|191|大丈夫なの？|
+|192|大丈夫？|
+|193|悔しいよ|
+|194|くやしい～|
+|195|ずる～い|
+|196|寂しいなぁ|
+|197|ごめんなさい|
+|198|私のせいだ|
+|199|がっかり～|
+|200|うそ…|
+|201|なんで…|
+|202|苦しいよ|
+|203|痛いなぁ…|
+|204|危ないよ|
+|205|気を付けて！|
+|206|許せない…|
+|207|飽きたなぁ|
+|208|つまんな～い|
+|209|納得できないよ|
+|210|おかしい！|
+|211|本当に？|
+|212|そうなの？|
+|213|お待たせ～|
+|214|だが断る|
+|215|ふふ|
+|216|えっ？|
+|219|恥ずかしいからまた今度ね|
+|220|そんなこと言うの？|
+|223|ふふっ。テレビつけちゃおう|
+|224|はぁーい|
+|225|なにー？|
+|226|どうしたの？|
+|227|なんでしょうか？|
+|228|およびでしょうか？|
+|229|あっ！誰かいるねー|
+|230|私も楽しかったよ。またねー|
+|231|ありがとう。またねー|
+|232|今日はよろしくね|
+|233|ふふっ|
+|234|まだ夜だよ|
+|235|もう夜だよ|
+|236|もう昼だよ|
+|237|まだ昼だよ|
+|238|もう朝だよ|
+|239|まだ朝だよ|
+|240|うーん、何型に見える？|
+|241|つかみどころ、ないかなぁ|
+|242|几帳面に見えるかなぁ？|
+|243|えー？わがままに見える？|
+|244|マイペースってよく言われるかも|
+|245|ん？なーにー？|
+|246|ん？いいよー|
+|247|気が乗らないなぁ|
+|249|こんな感じ？|
+|250|しょうがないなぁ|
+|251|あの人、何をしているのかなぁ？|
+|253|最低だよ|
+|254|もうやめて！|
+|255|こんばんは|
+|259|ひ・み・つ|
+|260|どーすこーい|
+|262|いいよぉ|
+|263|だめだよぉ|
+|264|そんなことないよ|
+|265|月曜日だよ|
+|266|火曜日だよ|
+|267|水曜日だよ|
+|268|木曜日だよ|
+|269|金曜日だよ|
+|270|土曜日だよ|
+|271|日曜日だよ|
+|272|ボトルの飲み物、飲んでもいいよぉ|
 
-# Action List
+# アクションリスト
 
-* Description example of action
+* アクションの記述例
 
 `LookAt(Camera)|Regular(15)`
 
-| Type | Description | Remarks |
+|種類|記述|備考|
 |:---|:---|:---|
-| Speech (id or string) | id: voice data and dialogue text of specified ID, string: dialogue text |
-| Move | Move (target designation) | Object, CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
-| Relative Move | Relative Move (Orientation Type, Travel Amount) | Orientation Type Specification: [Forward, Back, Left, Right] The amount of movement is 1 for float specification |
-| LookAut | LookAt (target specification) | Target specification: [Object, Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
-Attention (target designation, moving area) | target specification: [Object, Camera], moving area: [Body, Head, Eye] |
-Facial | Facial (faceId, 90, 5000) | Blend amount is 0 to 100 hours is milliseconds |
-| Emotional value change | EmotionChange (Happiness, 30) ||
-| Subtrigger start | SubTriggerStart (id) ||
-| Sub trigger stop | SubTriggerStop (id) ||
-| Mode change | ModeChange (Question, id) | Only one argument except query mode |
-| Behavior cue clear | QueueClear () ||
+|音声|Speech(id or string)|id:指定IDの音声データとセリフテキスト、string:セリフテキストの指定|
+|移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [Object,CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
+|相対移動|RelativeMove(向きタイプ, 移動量)|向きタイプ指定:[Forward,Back,Left,Right] 移動量は1がキャラ分くらいで float 指定|
+|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Object,Camera,CameraInvert](180度移譲の振り向きは未)|
+|注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Object,Camera], 動かす領域:[Body,Head,Eye]|
+|表情|Facial(faceId, 90, 5000)|ブレンド量は0-100 時間はミリ秒|
+|情動値変化|EmotionChange(Happiness,30)||
+|サブトリガー開始|SubTriggerStart(id)||
+|サブトリガー停止|SubTriggerStop(id)||
+|モードチェンジ|ModeChange(Question, id)|質問モード以外は引数はひとつのみ|
+|行動キュークリア|QueueClear()||
 
 
-# List of action options
+# アクションのオプションのリスト
 
-# Object recognition list
+# 物体認識リスト
 
