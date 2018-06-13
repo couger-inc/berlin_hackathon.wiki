@@ -278,7 +278,7 @@ Welcome to the berlin_hackathon wiki!
 `LookAt(Camera)|Regular(15)`
 
 | Type | Description | Remarks |
-|: - - - - - - - - - - - - |
+|:---|:---|:---|
 | Speech (id or string) | id: voice data and dialogue text of specified ID, string: dialogue text |
 | Move | Move (target designation) | Object, CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
 | Relative Move | Relative Move (Orientation Type, Travel Amount) | Orientation Type Specification: [Forward, Back, Left, Right] The amount of movement is 1 for float specification |
