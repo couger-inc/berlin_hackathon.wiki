@@ -279,10 +279,11 @@ Welcome to the berlin_hackathon wiki!
 
 |種類|記述|備考|
 |:---|:---|:---|
+|モーション再生|PlayMotion(id)|id:指定IDのモーションを再生|
 |音声|Speech(id or string)|id:指定IDの音声データとセリフテキスト、string:セリフテキストの指定|
 |移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [Object,CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
 |相対移動|RelativeMove(向きタイプ, 移動量)|向きタイプ指定:[Forward,Back,Left,Right] 移動量は1がキャラ分くらいで float 指定|
-|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Object,Camera,CameraInvert](180度移譲の振り向きは未)|
+|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Object,Camera,CameraInvert]|
 |注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Object,Camera], 動かす領域:[Body,Head,Eye]|
 |表情|Facial(faceId, 90, 5000)|ブレンド量は0-100 時間はミリ秒|
 |情動値変化|EmotionChange(Happiness,30)||
