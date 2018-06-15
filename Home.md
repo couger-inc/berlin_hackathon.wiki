@@ -275,7 +275,7 @@ Welcome to the berlin_hackathon wiki!
 
 * アクションの記述例
 
-`LookAt(Camera)|Regular(15)`
+`LookAt(Camera)|Speech(20)|PlayMotion(15)`
 
 |種類|記述|備考|
 |:---|:---|:---|
@@ -291,7 +291,6 @@ Welcome to the berlin_hackathon wiki!
 |サブトリガー停止|SubTriggerStop(id)||
 |モードチェンジ|ModeChange(Question, id)|質問モード以外は引数はひとつのみ|
 |行動キュークリア|QueueClear()||
-
 
 # アクションのオプションのリスト
 
@@ -380,4 +379,3 @@ Welcome to the berlin_hackathon wiki!
 |89|hair drier|
 |90|toothbrush|
 |91|naganegi|
-
