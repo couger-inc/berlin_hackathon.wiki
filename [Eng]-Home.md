@@ -275,7 +275,7 @@ Welcome to the berlin_hackathon wiki!
 
 * Description example of action
 
-`LookAt(Camera)|Regular(15)`
+`LookAt(Camera)|Speech(15)`
 
 | Type | Description | Remarks |
 |:---|:---|:---|
