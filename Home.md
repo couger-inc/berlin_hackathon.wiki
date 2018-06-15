@@ -295,6 +295,8 @@ Welcome to the berlin_hackathon wiki!
 
 # アクションのオプションのリスト
 
+# 表情のリスト
+
 # 物体認識リスト
 
 |ID|物体ラベル|
