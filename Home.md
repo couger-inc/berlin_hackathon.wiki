@@ -275,16 +275,36 @@ Welcome to the berlin_hackathon wiki!
 
 * アクションの記述例
 
-`LookAt(Camera)|Speech(20)|PlayMotion(15)`
+```json
+{
+  actions: [
+    {
+      type: 'LookAt',
+      args: ['Camera']
+    },
+    {
+      type: 'Speech',
+      args: ['20']
+    },
+    {
+      type: 'PlayMotion',
+      args: ['15']
+    },
+    {
+      type: 'EmotionChange',
+      args: ['Happiness', '30']
+    }
+  ]
+}
+```
 
 |種類|記述|備考|
 |:---|:---|:---|
 |モーション再生|PlayMotion(id)|id:指定IDのモーションを再生|
 |音声|Speech(id or string)|id:指定IDの音声データとセリフテキスト、string:セリフテキストの指定|
-|移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [Object,CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
-|相対移動|RelativeMove(向きタイプ, 移動量)|向きタイプ指定:[Forward,Back,Left,Right] 移動量は1がキャラ分くらいで float 指定|
-|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Object,Camera,CameraInvert]|
-|注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Object,Camera], 動かす領域:[Body,Head,Eye]|
+|移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
+|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Camera,CameraInvert]|
+|注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Camera], 動かす領域:[Body,Head,Eye]|
 |表情|Facial(faceId, 90, 5000)|ブレンド量は0-100 時間はミリ秒|
 |情動値変化|EmotionChange(Happiness,30)|特定の情動値を増減する。<br />　引数1　情動ID<br />　引数2　増減量 [-100～100]|
 |サブトリガー指定|SubTrigger(id)|サブトリガーの指定|
@@ -293,7 +313,55 @@ Welcome to the berlin_hackathon wiki!
 |モードチェンジ|ModeChange(Question, id)|質問モード以外は引数はひとつのみ|
 |行動キュークリア|QueueClear()||
 
-# アクションのオプションのリスト
+# 情動リスト
+
+|ID|値|説明|
+|:---|:---|:---|
+|1|Happiness|【喜び】・嬉しさ・幸福感|
+|2|Sadness|【悲しみ】・悲哀・不幸感|
+|3|Fear|【恐れ】・怖さ・恐怖|
+|4|Anger|【怒り】・苛立ち|
+|5|Disgust|【嫌悪】・苦手な気持ち・嫌な気持ち|
+|6|Surprise|【驚き】|
+|7|Pleasure|【楽しさ】・面白さ・愉快さ|
+|8|Love|【愛情】・慈しみ・愛する気持ち|
+|9|Gratitude|【謝意】・感謝の気持ち・報恩の念|
+|10|Congratulation|【祝意】・祝福の気持ち（共感）|
+|11|Shyness|【含羞心】・照れる気持ち|
+|12|Expectation|【期待感】・希望・切望・熱望|
+|13|Euphoria|【高揚感】・陶酔する気持ち|
+|14|Relief|【安心感】・安堵感|
+|15|Motivation|【意欲】・やる気・夢中・熱中・熱狂|
+|16|Assuredness|【自信】・信念・不屈の精神|
+|17|Pride|【自尊心】・誇り・優越感|
+|18|Contempt|【侮蔑心】・軽視・小馬鹿にする気持ち|
+|19|Schadenfreude|【いい気味】・ざまあ・メシウマ|
+|20|Interest|【興味】・関心・好奇心|
+|21|Adoration|【憧れ】・羨望・崇敬|
+|22|Contentment|【満足感】・充足感|
+|23|Confidence|【信頼感】・信用する気持ち|
+|24|Inferiority|【劣等感】・無力感・敗北感|
+|25|Shame|【羞恥心】・恥ずかしさ|
+|26|Pity|【哀れみ】・同情（共感）|
+|27|Melancholy|【憂鬱】・哀愁・物悲しさ|
+|28|Anxiety|【不安感】・心配・懸念|
+|29|Regret|【悔しさ】・後悔・残念・無念|
+|30|Boredom|【倦怠感】・退屈な気持ち|
+|31|Envy|【嫉妬心】・妬む気持ち|
+|32|Desolation|【寂しさ】・空しさ・孤独感|
+|33|Suffering|【苦しみ】・痛み|
+|34|Guilt|【罪悪感】・情けなさ・自責の念|
+|35|Panic|【戸惑い】・困惑する気持ち|
+|36|Vigilance|【警戒心】・用心する気持ち|
+|37|Distrust|【不信感】・疑惑の気持ち|
+|38|Shock|【喪心】・ショック|
+|39|Awe|【畏怖】・畏れ敬う気持ち|
+|40|Hostility|【敵意】・敵対心・反抗心|
+|41|Disrespect|【不敬】・軽蔑する気持ち|
+|42|Discontent|【不満感】・不服な気持ち|
+|43|Hatred|【憎しみ】・恨み|
+|44|Indignation|【義憤】・憤り・正義感|
+|45|Disappointment|【失意】・失望・絶望・落胆・がっかり|
 
 # 表情のリスト
 
