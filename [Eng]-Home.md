@@ -304,8 +304,8 @@ Welcome to the berlin_hackathon wiki!
 | Speech (id or string) | id: voice data and dialogue text of specified ID, string: dialogue text |
 | Move | Move (target designation) |CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
 | LookAt | LookAt (target specification) | Target specification: [Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
-Attention (target designation, moving area) | target specification: [Camera], moving area: [Body, Head, Eye] |
-Facial | Facial (faceId, 90, 5000) | Blend amount is 0 to 100 hours is milliseconds |
+| Attention (target designation, moving area) | target specification: [Camera], moving area: [Body, Head, Eye] |
+| Facial | Facial (faceId, 90, 5000) | Blend amount is 0 to 100 hours is milliseconds |
 | Emotional value change | EmotionChange (Happiness, 30) ||
 | Subtrigger | SubTrigger (id) ||
 | Subtrigger start | SubTriggerStart (id) ||
@@ -315,80 +315,80 @@ Facial | Facial (faceId, 90, 5000) | Blend amount is 0 to 100 hours is milliseco
 
 # list of emotion
 
-|ID|値|説明|
+|ID|Value|Desctiption|
 |:---|:---|:---|
-|1|Happiness|【喜び】・嬉しさ・幸福感|
-|2|Sadness|【悲しみ】・悲哀・不幸感|
-|3|Fear|【恐れ】・怖さ・恐怖|
-|4|Anger|【怒り】・苛立ち|
-|5|Disgust|【嫌悪】・苦手な気持ち・嫌な気持ち|
-|6|Surprise|【驚き】|
-|7|Pleasure|【楽しさ】・面白さ・愉快さ|
-|8|Love|【愛情】・慈しみ・愛する気持ち|
-|9|Gratitude|【謝意】・感謝の気持ち・報恩の念|
-|10|Congratulation|【祝意】・祝福の気持ち（共感）|
-|11|Shyness|【含羞心】・照れる気持ち|
-|12|Expectation|【期待感】・希望・切望・熱望|
-|13|Euphoria|【高揚感】・陶酔する気持ち|
-|14|Relief|【安心感】・安堵感|
-|15|Motivation|【意欲】・やる気・夢中・熱中・熱狂|
-|16|Assuredness|【自信】・信念・不屈の精神|
-|17|Pride|【自尊心】・誇り・優越感|
-|18|Contempt|【侮蔑心】・軽視・小馬鹿にする気持ち|
-|19|Schadenfreude|【いい気味】・ざまあ・メシウマ|
-|20|Interest|【興味】・関心・好奇心|
-|21|Adoration|【憧れ】・羨望・崇敬|
-|22|Contentment|【満足感】・充足感|
-|23|Confidence|【信頼感】・信用する気持ち|
-|24|Inferiority|【劣等感】・無力感・敗北感|
-|25|Shame|【羞恥心】・恥ずかしさ|
-|26|Pity|【哀れみ】・同情（共感）|
-|27|Melancholy|【憂鬱】・哀愁・物悲しさ|
-|28|Anxiety|【不安感】・心配・懸念|
-|29|Regret|【悔しさ】・後悔・残念・無念|
-|30|Boredom|【倦怠感】・退屈な気持ち|
-|31|Envy|【嫉妬心】・妬む気持ち|
-|32|Desolation|【寂しさ】・空しさ・孤独感|
-|33|Suffering|【苦しみ】・痛み|
-|34|Guilt|【罪悪感】・情けなさ・自責の念|
-|35|Panic|【戸惑い】・困惑する気持ち|
-|36|Vigilance|【警戒心】・用心する気持ち|
-|37|Distrust|【不信感】・疑惑の気持ち|
-|38|Shock|【喪心】・ショック|
-|39|Awe|【畏怖】・畏れ敬う気持ち|
-|40|Hostility|【敵意】・敵対心・反抗心|
-|41|Disrespect|【不敬】・軽蔑する気持ち|
-|42|Discontent|【不満感】・不服な気持ち|
-|43|Hatred|【憎しみ】・恨み|
-|44|Indignation|【義憤】・憤り・正義感|
-|45|Disappointment|【失意】・失望・絶望・落胆・がっかり|
+|1|Happiness|【Pleasure】 · happiness · happiness feeling|
+|2|Sadness|【Sadness】 · sadness · unhappiness|
+|3|Fear|【Fear】 · Fear · Fear|
+|4|Anger|【Anger】 · irritation|
+|5|Disgust|【Disgust】 · I am bad · I hate it|
+|6|Surprise|【surprise】|
+|7|Pleasure|【Fun】 · Fun · Fun|
+|8|Love|【[Affection】 · compassion · love feeling|
+|9|Gratitude|【Gratitude】 · Feelings of gratitude · Remembrance|
+|10|Congratulation|【Congratulation】 · Feeling of blessing (empathy)|
+|11|Shyness|【Included Mind】 · Empathy|
+|12|Expectation|【Expectation】 · hope · desire · desire|
+|13|Euphoria|【Exaltation】 · Feeling of euphoria|
+|14|Relief|【Reliability】 · Relieving feeling|
+|15|Motivation|【Motivation】 · motivation · crazy · enthusiasm · enthusiasm|
+|16|Assuredness|【Confidence】 · belief · indomitable spirit|
+|17|Pride|【Self-esteem】 · Proud · Superiority|
+|18|Contempt|【Disdain】 · disdain · feelings of making a small fool|
+|19|Schadenfreude|【Good taste】 · Karuai · Meshiba|
+|20|Interest|【Interest】 · interest · curiosity|
+|21|Adoration|【Adore】 · Envy · Reverence|
+|22|Contentment|【Satisfaction】 - Satisfaction|
+|23|Confidence|【Trust feeling】 · Feelings to trust|
+|24|Inferiority|【Inferior Sense】 ・Powerlessness ・Stopping|
+|25|Shame|【Shame】 - Embarrassment|
+|26|Pity|【Compassion】 · Compassion (empathy)|
+|27|Melancholy|【Melancholy】 · sadness · sadness|
+|28|Anxiety|【Anxiety】 · Anxiety · Concern|
+|29|Regret|【Regret】 · regret · regret · mind|
+|30|Boredom|【Fatigue】 · Bored feelings|
+|31|Envy|【Jealousy】 · feelings of jealousy|
+|32|Desolation|【Loneliness】 · Emptiness · Loneliness|
+|33|Suffering|【Suffering】 · Pain|
+|34|Guilt|【Guilt feelings】 · Mercilessness · Self-responsibility|
+|35|Panic|【Embarrassment】 · Feeling confused|
+|36|Vigilance|【Warning Heart】 · Feeling to be careful|
+|37|Distrust|【Distrust of Feeling】 · Doubtful feelings|
+|38|Shock|【Death】 · Shock|
+|39|Awe|【Awe】 · Feeling respect for fear|
+|40|Hostility|【Hostilities】・The enemy’s heart and rebellion|
+|41|Disrespect|【Exaltation】 · Feeling contempt|
+|42|Discontent|【Feeling of dissatisfaction】 · Displeased feelings|
+|43|Hatred|【Hatred】 · Hatred|
+|44|Indignation|【Righteousness】 · indignation · justice sense|
+|45|Disappointment|【Disappointment】 · Disappointment · Despair · Disappointment · Disappointment|
 
 # list of facial
 
-|ID|説明|
+|ID|Description|
 |:---|:---|
-|0|無表情|
-|1|喜び系|
-|2|悲しみ系|
-|3|恐れ系|
-|4|怒り系|
-|5|嫌悪系|
-|6|驚き系|
-|7|喜び＋悲しみ系|
-|8|喜び＋恐れ系|
-|9|喜び＋怒り系|
-|10|喜び＋嫌悪系|
-|11|喜び＋驚き系|
-|12|悲しみ＋恐れ系|
-|13|悲しみ＋怒り系|
-|14|悲しみ＋嫌悪系|
-|15|悲しみ＋驚き系|
-|16|恐れ＋怒り系|
-|17|恐れ＋嫌悪系|
-|18|恐れ＋驚き系|
-|19|怒り＋嫌悪系|
-|20|怒り＋驚き系|
-|21|嫌悪＋驚き系|
+|0|Expressionless|
+|1|Pleasure line|
+|2|Sorrow system|
+|3|Fear system|
+|4|Angry system|
+|5|Aversion|
+|6|Surprising system|
+|7|Joy + sorrow system|
+|8|Pleasure + fear system|
+|9|Joy + anger|
+|10|Joy + disgust|
+|11|Joy + surprise|
+|12|Sorrow + fear system|
+|13|Sadness + angry system|
+|14|Sadness + disgust|
+|15|Sorrow + surprise system|
+|16|Fear + angry system|
+|17|Fear + disgust|
+|18|Fear + surprise system|
+|19|Anger + aversion|
+|20|Anger + surprise system|
+|21|Aversion + surprise system|
 
 # Object recognition list
 
