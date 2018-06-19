@@ -305,7 +305,7 @@ Welcome to the berlin_hackathon wiki!
 | Move | Move (target designation) |CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
 | LookAt | LookAt (target specification) | Target specification: [Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
 | Attention (target designation, moving area) | target specification: [Camera], moving area: [Body, Head, Eye] |
-| Facial | Facial (faceId, 90, 5000) | Blend amount is 0 to 100 hours is milliseconds |
+| Facial | Facial (faceId, 90, 5000) | Blend amount is 0 to 100 / milliseconds |
 | Emotional value change | EmotionChange (Happiness, 30) ||
 | Subtrigger | SubTrigger (id) ||
 | Subtrigger start | SubTriggerStart (id) ||
@@ -313,17 +313,17 @@ Welcome to the berlin_hackathon wiki!
 | Mode change | ModeChange (Question, id) | Only one argument except query mode |
 | Behavior cue clear | QueueClear () ||
 
-# list of emotion
+# List of emotion
 
 |ID|Value|Desctiption|
 |:---|:---|:---|
 |1|Happiness|【Pleasure】 · happiness · happiness feeling|
 |2|Sadness|【Sadness】 · sadness · unhappiness|
-|3|Fear|【Fear】 · Fear · Fear|
+|3|Fear|【Fear】 · Fear |
 |4|Anger|【Anger】 · irritation|
 |5|Disgust|【Disgust】 · I am bad · I hate it|
 |6|Surprise|【surprise】|
-|7|Pleasure|【Fun】 · Fun · Fun|
+|7|Pleasure|【Fun】 · Fun |
 |8|Love|【[Affection】 · compassion · love feeling|
 |9|Gratitude|【Gratitude】 · Feelings of gratitude · Remembrance|
 |10|Congratulation|【Congratulation】 · Feeling of blessing (empathy)|
@@ -338,10 +338,10 @@ Welcome to the berlin_hackathon wiki!
 |19|Schadenfreude|【Good taste】 · Karuai · Meshiba|
 |20|Interest|【Interest】 · interest · curiosity|
 |21|Adoration|【Adore】 · Envy · Reverence|
-|22|Contentment|【Satisfaction】 - Satisfaction|
+|22|Contentment|【Satisfaction】 · Satisfaction|
 |23|Confidence|【Trust feeling】 · Feelings to trust|
 |24|Inferiority|【Inferior Sense】 ・Powerlessness ・Stopping|
-|25|Shame|【Shame】 - Embarrassment|
+|25|Shame|【Shame】 · Embarrassment|
 |26|Pity|【Compassion】 · Compassion (empathy)|
 |27|Melancholy|【Melancholy】 · sadness · sadness|
 |28|Anxiety|【Anxiety】 · Anxiety · Concern|
@@ -363,7 +363,7 @@ Welcome to the berlin_hackathon wiki!
 |44|Indignation|【Righteousness】 · indignation · justice sense|
 |45|Disappointment|【Disappointment】 · Disappointment · Despair · Disappointment · Disappointment|
 
-# list of facial
+# List of facial expressions
 
 |ID|Description|
 |:---|:---|
