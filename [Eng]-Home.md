@@ -300,7 +300,7 @@ Welcome to the berlin_hackathon wiki!
 
 | Type | Description | Remarks |
 |:---|:---|:---|
-| Play motion |PlayMotion(id)|id: motion data of specified ID|
+| Play motion |Motion(id)|id: motion data of specified ID|
 | Speech (id or string) | id: voice data and dialogue text of specified ID, string: dialogue text |
 | Move | Move (target designation) |CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
 | LookAt | LookAt (target specification) | Target specification: [Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
