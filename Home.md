@@ -1,5 +1,47 @@
 Welcome to the berlin_hackathon wiki!
 
+# アクションリスト
+
+* アクションの記述例
+
+```js
+{
+  actions: [
+    {
+      type: 'LookAt',
+      args: ['Camera']
+    },
+    {
+      type: 'Speech',
+      args: ['20']
+    },
+    {
+      type: 'PlayMotion',
+      args: ['15']
+    },
+    {
+      type: 'EmotionChange',
+      args: ['Happiness', '30']
+    }
+  ]
+}
+```
+
+|種類|記述|備考|
+|:---|:---|:---|
+|モーション再生|Motion(id)|id:指定IDのモーションを再生|
+|音声|Speech(id or string)|id:指定IDの音声データとセリフテキスト、string:セリフテキストの指定|
+|移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
+|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Camera,CameraInvert]|
+|注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Camera], 動かす領域:[Body,Head,Eye]|
+|表情|Facial(faceId, 90, 5000)|引数1　表情ID<br />引数2　ブレンド量は0-100<br />引数3　継続時間（時間はミリ秒）|
+|情動値変化|EmotionChange(Happiness,30)|特定の情動値を増減する。<br />　引数1　情動ID<br />　引数2　増減量 [-100～100]|
+|サブトリガー指定|SubTrigger(id)|サブトリガーの指定|
+|サブトリガー開始|SubTriggerStart(id)|指定したサブトリガーを開放する|
+|サブトリガー停止|SubTriggerStop(id)|指定したサブトリガーの開放を停止する|
+|モードチェンジ|ModeChange(Question, id)|質問モード以外は引数はひとつのみ|
+|行動キュークリア|QueueClear()||
+
 # モーションリスト
 
 |モーションID|名前|説明|
@@ -270,48 +312,6 @@ Welcome to the berlin_hackathon wiki!
 |270|土曜日だよ|
 |271|日曜日だよ|
 |272|ボトルの飲み物、飲んでもいいよぉ|
-
-# アクションリスト
-
-* アクションの記述例
-
-```js
-{
-  actions: [
-    {
-      type: 'LookAt',
-      args: ['Camera']
-    },
-    {
-      type: 'Speech',
-      args: ['20']
-    },
-    {
-      type: 'PlayMotion',
-      args: ['15']
-    },
-    {
-      type: 'EmotionChange',
-      args: ['Happiness', '30']
-    }
-  ]
-}
-```
-
-|種類|記述|備考|
-|:---|:---|:---|
-|モーション再生|Motion(id)|id:指定IDのモーションを再生|
-|音声|Speech(id or string)|id:指定IDの音声データとセリフテキスト、string:セリフテキストの指定|
-|移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
-|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Camera,CameraInvert]|
-|注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Camera], 動かす領域:[Body,Head,Eye]|
-|表情|Facial(faceId, 90, 5000)|引数1　表情ID<br />引数2　ブレンド量は0-100<br />引数3　継続時間（時間はミリ秒）|
-|情動値変化|EmotionChange(Happiness,30)|特定の情動値を増減する。<br />　引数1　情動ID<br />　引数2　増減量 [-100～100]|
-|サブトリガー指定|SubTrigger(id)|サブトリガーの指定|
-|サブトリガー開始|SubTriggerStart(id)|指定したサブトリガーを開放する|
-|サブトリガー停止|SubTriggerStop(id)|指定したサブトリガーの開放を停止する|
-|モードチェンジ|ModeChange(Question, id)|質問モード以外は引数はひとつのみ|
-|行動キュークリア|QueueClear()||
 
 # 情動リスト
 
