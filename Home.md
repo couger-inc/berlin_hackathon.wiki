@@ -305,7 +305,7 @@ Welcome to the berlin_hackathon wiki!
 |移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
 |振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Camera,CameraInvert]|
 |注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Camera], 動かす領域:[Body,Head,Eye]|
-|表情|Facial(faceId, 90, 5000)|ブレンド量は0-100 時間はミリ秒|
+|表情|Facial(faceId, 90, 5000)|引数1　表情ID<br />引数2　ブレンド量は0-100<br />引数3　継続時間（時間はミリ秒）|
 |情動値変化|EmotionChange(Happiness,30)|特定の情動値を増減する。<br />　引数1　情動ID<br />　引数2　増減量 [-100～100]|
 |サブトリガー指定|SubTrigger(id)|サブトリガーの指定|
 |サブトリガー開始|SubTriggerStart(id)|指定したサブトリガーを開放する|
