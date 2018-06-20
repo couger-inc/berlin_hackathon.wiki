@@ -35,7 +35,7 @@ Welcome to the berlin_hackathon wiki!
 |振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Camera,CameraInvert]|
 |注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Camera], 動かす領域:[Body,Head,Eye]|
 |表情|Facial([id](#表情リスト), 90, 5000)|引数1　[表情ID](#表情リスト)<br />引数2　ブレンド量は0-100<br />引数3　継続時間（時間はミリ秒）|
-|情動値変化|EmotionChange(Happiness,30)|特定の情動値を増減する。<br />　引数1　情動ID<br />　引数2　増減量 [-100～100]|
+|情動値変化|EmotionChange([id](#情動リスト),30)|特定の情動値を増減する。<br />　引数1　[情動ID](#情動リスト)<br />　引数2　増減量 [-100～100]|
 |サブトリガー指定|SubTrigger(id)|サブトリガーの指定|
 |サブトリガー開始|SubTriggerStart(id)|指定したサブトリガーを開放する|
 |サブトリガー停止|SubTriggerStop(id)|指定したサブトリガーの開放を停止する|
