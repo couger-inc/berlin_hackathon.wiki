@@ -29,12 +29,12 @@ Welcome to the berlin_hackathon wiki!
 
 |種類|記述|備考|
 |:---|:---|:---|
-|モーション再生|Motion([id](#モーションリスト))|id:指定IDのモーションを再生|
-|音声|Speech(id or string)|id:指定IDの音声データとセリフテキスト、string:セリフテキストの指定|
+|モーション再生|Motion([id](#モーションリスト))|id:[指定ID](#モーションリスト)のモーションを再生|
+|音声|Speech([id](#音声データリスト) or string)|id:[指定ID](#音声データリスト)の音声データとセリフテキスト、string:セリフテキストの指定|
 |移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
 |振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Camera,CameraInvert]|
 |注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Camera], 動かす領域:[Body,Head,Eye]|
-|表情|Facial(faceId, 90, 5000)|引数1　表情ID<br />引数2　ブレンド量は0-100<br />引数3　継続時間（時間はミリ秒）|
+|表情|Facial([id](#表情リスト), 90, 5000)|引数1　[表情ID](#表情リスト)<br />引数2　ブレンド量は0-100<br />引数3　継続時間（時間はミリ秒）|
 |情動値変化|EmotionChange(Happiness,30)|特定の情動値を増減する。<br />　引数1　情動ID<br />　引数2　増減量 [-100～100]|
 |サブトリガー指定|SubTrigger(id)|サブトリガーの指定|
 |サブトリガー開始|SubTriggerStart(id)|指定したサブトリガーを開放する|
