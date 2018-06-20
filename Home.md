@@ -300,7 +300,7 @@ Welcome to the berlin_hackathon wiki!
 
 |種類|記述|備考|
 |:---|:---|:---|
-|モーション再生|PlayMotion(id)|id:指定IDのモーションを再生|
+|モーション再生|Motion(id)|id:指定IDのモーションを再生|
 |音声|Speech(id or string)|id:指定IDの音声データとセリフテキスト、string:セリフテキストの指定|
 |移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
 |振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Camera,CameraInvert]|
