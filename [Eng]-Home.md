@@ -275,7 +275,7 @@ Welcome to the berlin_hackathon wiki!
 
 * Description example of action
 
-```json
+```js
 {
   actions: [
     {
