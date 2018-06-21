@@ -11,10 +11,10 @@ Welcome to the berlin_hackathon wiki!
 |1|移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
 |2|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Camera,CameraInvert]|
 |10|注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Camera], 動かす領域:[Body,Head,Eye]|
+||注目リセット|ResetAttention()||
+||停止|Wait(int)|指定したミリ秒停止します|
 |11|表情|Facial([id](#表情リスト), 90, 5000)|引数1　[表情ID](#表情リスト)<br />引数2　ブレンド量は0-100<br />引数3　継続時間（時間はミリ秒）|
 |8|情動値変化|EmotionChange([id](#情動リスト),30)|特定の情動値を増減する。<br />　引数1　[情動ID](#情動リスト)<br />　引数2　増減量 [-100～100]|
-||表情リセット|ResetAttention()||
-||停止|Wait(int)|指定したミリ秒停止します|
 |7|行動キュークリア|QueueClear()||
 
 # モーションリスト
