@@ -1,5 +1,24 @@
 Welcome to the berlin_hackathon wiki!
 
+# Action List
+
+* Description example of action
+
+| Type | Description | Remarks |
+|:---|:---|:---|
+| Play motion |Motion(id)|id: motion data of specified ID|
+| Speech (id or string) | id: voice data and dialogue text of specified ID, string: dialogue text |
+| Move | Move (target designation) |CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
+| LookAt | LookAt (target specification) | Target specification: [Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
+| Attention (target designation, moving area) | target specification: [Camera], moving area: [Body, Head, Eye] |
+| Facial | Facial (faceId, 90, 5000) | Blend amount is 0 to 100 / milliseconds |
+| Emotional value change | EmotionChange (Happiness, 30) ||
+| Subtrigger | SubTrigger (id) ||
+| Subtrigger start | SubTriggerStart (id) ||
+| Sub trigger stop | SubTriggerStop (id) ||
+| Mode change | ModeChange (Question, id) | Only one argument except query mode |
+| Behavior cue clear | QueueClear () ||
+
 # Motion List
 
 |Motion ID|Name|Desc|
@@ -270,48 +289,6 @@ Welcome to the berlin_hackathon wiki!
 | 270 | It's Saturday,
 | 271 | It's Sunday |
 | 272 | You can drink a bottle of drinks | 
-
-# Action List
-
-* Description example of action
-
-```js
-{
-  actions: [
-    {
-      type: 'LookAt',
-      args: ['Camera']
-    },
-    {
-      type: 'Speech',
-      args: ['20']
-    },
-    {
-      type: 'PlayMotion',
-      args: ['15']
-    },
-    {
-      type: 'EmotionChange',
-      args: ['Happiness', '30']
-    }
-  ]
-}
-```
-
-| Type | Description | Remarks |
-|:---|:---|:---|
-| Play motion |Motion(id)|id: motion data of specified ID|
-| Speech (id or string) | id: voice data and dialogue text of specified ID, string: dialogue text |
-| Move | Move (target designation) |CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
-| LookAt | LookAt (target specification) | Target specification: [Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
-| Attention (target designation, moving area) | target specification: [Camera], moving area: [Body, Head, Eye] |
-| Facial | Facial (faceId, 90, 5000) | Blend amount is 0 to 100 / milliseconds |
-| Emotional value change | EmotionChange (Happiness, 30) ||
-| Subtrigger | SubTrigger (id) ||
-| Subtrigger start | SubTriggerStart (id) ||
-| Sub trigger stop | SubTriggerStop (id) ||
-| Mode change | ModeChange (Question, id) | Only one argument except query mode |
-| Behavior cue clear | QueueClear () ||
 
 # List of emotion
 
