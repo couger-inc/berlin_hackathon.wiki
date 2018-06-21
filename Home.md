@@ -2,30 +2,7 @@ Welcome to the berlin_hackathon wiki!
 
 # アクションリスト
 
-* アクションの記述例
-
-```js
-{
-  actions: [
-    {
-      type: 'LookAt',
-      args: ['Camera']
-    },
-    {
-      type: 'Speech',
-      args: ['20']
-    },
-    {
-      type: 'PlayMotion',
-      args: ['15']
-    },
-    {
-      type: 'EmotionChange',
-      args: ['Happiness', '30']
-    }
-  ]
-}
-```
+* アクションの記述は、[こちら](https://github.com/couger-inc/berlin_hackathon/wiki/%E9%80%81%E5%8F%97%E4%BF%A1%E3%83%87%E3%83%BC%E3%82%BF%E5%BD%A2%E5%BC%8F#%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%8B%E3%82%89%E3%82%A2%E3%83%97%E3%83%AA%E3%81%B8%E3%81%AE%E9%80%81%E4%BF%A1%E3%83%87%E3%83%BC%E3%82%BF%E5%BD%A2%E5%BC%8F)を参照
 
 |種類|記述|備考|
 |:---|:---|:---|
