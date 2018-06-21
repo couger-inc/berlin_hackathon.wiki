@@ -6,13 +6,13 @@ Welcome to the berlin_hackathon wiki!
 
 | Type | Description | Remarks |
 |:---|:---|:---|
-| Play motion |Motion(id)|id: motion data of specified ID|
-| Speech (id or string) | id: voice data and dialogue text of specified ID, string: dialogue text |
+| Play motion |Motion([id](#motion-list))|id: motion data of [specified ID](#motion-list)|
+| Speech ([id](#audio-data-list) or string) | id: voice data and dialogue text of [specified ID](#audio-data-list), string: dialogue text |
 | Move | Move (target designation) |CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
 | LookAt | LookAt (target specification) | Target specification: [Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
 | Attention (target designation, moving area) | target specification: [Camera], moving area: [Body, Head, Eye] |
-| Facial | Facial (faceId, 90, 5000) | Blend amount is 0 to 100 / milliseconds |
-| Emotional value change | EmotionChange (Happiness, 30) ||
+| Facial | Facial ([id](#list-of-facial-expressions), 90, 5000) | Blend amount is 0 to 100 / milliseconds |
+| Emotional value change | EmotionChange ([id](#list-of-emotion), 30) ||
 | Subtrigger | SubTrigger (id) ||
 | Subtrigger start | SubTriggerStart (id) ||
 | Sub trigger stop | SubTriggerStop (id) ||
