@@ -4,20 +4,20 @@ Welcome to the berlin_hackathon wiki!
 
 * アクションの記述は、[こちら](https://github.com/couger-inc/berlin_hackathon/wiki/%E9%80%81%E5%8F%97%E4%BF%A1%E3%83%87%E3%83%BC%E3%82%BF%E5%BD%A2%E5%BC%8F#%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%8B%E3%82%89%E3%82%A2%E3%83%97%E3%83%AA%E3%81%B8%E3%81%AE%E9%80%81%E4%BF%A1%E3%83%87%E3%83%BC%E3%82%BF%E5%BD%A2%E5%BC%8F)を参照
 
-|種類|記述|備考|
-|:---|:---|:---|
-|モーション再生|Motion([id](#モーションリスト))|id:[指定ID](#モーションリスト)のモーションを再生|
-|音声|Speech([id](#音声データリスト) or string)|id:[指定ID](#音声データリスト)の音声データとセリフテキスト、string:セリフテキストの指定|
-|移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
-|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Camera,CameraInvert]|
-|注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Camera], 動かす領域:[Body,Head,Eye]|
-|表情|Facial([id](#表情リスト), 90, 5000)|引数1　[表情ID](#表情リスト)<br />引数2　ブレンド量は0-100<br />引数3　継続時間（時間はミリ秒）|
-|情動値変化|EmotionChange([id](#情動リスト),30)|特定の情動値を増減する。<br />　引数1　[情動ID](#情動リスト)<br />　引数2　増減量 [-100～100]|
-|サブトリガー指定|SubTrigger(id)|サブトリガーの指定|
-|サブトリガー開始|SubTriggerStart(id)|指定したサブトリガーを開放する|
-|サブトリガー停止|SubTriggerStop(id)|指定したサブトリガーの開放を停止する|
-|モードチェンジ|ModeChange(Question, id)|質問モード以外は引数はひとつのみ|
-|行動キュークリア|QueueClear()||
+|アクションID|種類|記述|備考|
+|:---|:---|:---|:---|
+|21|モーション再生|Motion([id](#モーションリスト))|id:[指定ID](#モーションリスト)のモーションを再生|
+|20|音声|Speech([id](#音声データリスト) or string)|id:[指定ID](#音声データリスト)の音声データとセリフテキスト、string:セリフテキストの指定|
+|1|移動|Move(ターゲットの指定)|ターゲットの指定は下記を参考に [CameraFrontBustup,CameraFrontBody,CameraOut]が可能|
+|2|振り向き|LookAt(ターゲットの指定)|ターゲットの指定:[Camera,CameraInvert]|
+|10|注目|Attention(ターゲットの指定, 動かす領域)|ターゲットの指定:[Camera], 動かす領域:[Body,Head,Eye]|
+|11|表情|Facial([id](#表情リスト), 90, 5000)|引数1　[表情ID](#表情リスト)<br />引数2　ブレンド量は0-100<br />引数3　継続時間（時間はミリ秒）|
+|8|情動値変化|EmotionChange([id](#情動リスト),30)|特定の情動値を増減する。<br />　引数1　[情動ID](#情動リスト)<br />　引数2　増減量 [-100～100]|
+|-|サブトリガー指定|SubTrigger(id)|サブトリガーの指定|
+|4|サブトリガー開始|SubTriggerStart(id)|指定したサブトリガーを開放する|
+|5|サブトリガー停止|SubTriggerStop(id)|指定したサブトリガーの開放を停止する|
+|6|モードチェンジ|ModeChange(Question, id)|質問モード以外は引数はひとつのみ|
+|7|行動キュークリア|QueueClear()||
 
 # モーションリスト
 
