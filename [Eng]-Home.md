@@ -4,20 +4,20 @@ Welcome to the berlin_hackathon wiki!
 
 * Description example of action
 
-| Type | Description | Remarks |
-|:---|:---|:---|
-| Play motion |Motion([id](#motion-list))|id: motion data of [specified ID](#motion-list)|
-| Speech ([id](#audio-data-list) or string) | id: voice data and dialogue text of [specified ID](#audio-data-list), string: dialogue text |
-| Move | Move (target designation) |CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
-| LookAt | LookAt (target specification) | Target specification: [Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
-| Attention (target designation, moving area) | target specification: [Camera], moving area: [Body, Head, Eye] |
-| Facial | Facial ([id](#list-of-facial-expressions), 90, 5000) | Blend amount is 0 to 100 / milliseconds |
-| Emotional value change | EmotionChange ([id](#list-of-emotion), 30) ||
-| Subtrigger | SubTrigger (id) ||
-| Subtrigger start | SubTriggerStart (id) ||
-| Sub trigger stop | SubTriggerStop (id) ||
-| Mode change | ModeChange (Question, id) | Only one argument except query mode |
-| Behavior cue clear | QueueClear () ||
+|Action ID| Type | Description | Remarks |
+|:---|:---|:---|:---|
+| 21 | Play motion |Motion([id](#motion-list))|id: motion data of [specified ID](#motion-list)|
+| 20 | Speech ([id](#audio-data-list) or string) | id: voice data and dialogue text of [specified ID](#audio-data-list), string: dialogue text |
+| 1 | Move | Move (target designation) |CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
+| 2 | LookAt | LookAt (target specification) | Target specification: [Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
+| 10 | Attention (target designation, moving area) | target specification: [Camera], moving area: [Body, Head, Eye] |
+| 11 | Facial | Facial ([id](#list-of-facial-expressions), 90, 5000) | Blend amount is 0 to 100 / milliseconds |
+| 8 | Emotional value change | EmotionChange ([id](#list-of-emotion), 30) ||
+| - | Subtrigger | SubTrigger (id) ||
+| 4 | Subtrigger start | SubTriggerStart (id) ||
+| 5 | Sub trigger stop | SubTriggerStop (id) ||
+| 6 | Mode change | ModeChange (Question, id) | Only one argument except query mode |
+| 7 | Behavior cue clear | QueueClear () ||
 
 # Motion List
 
