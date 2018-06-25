@@ -1,4 +1,3 @@
-アプリとサーバーとの通信は、[Protocol Buffers](https://developers.google.com/protocol-buffers/) を使用する。
 To communicate between the application and the server, we use [Protocol Buffers](https://developers.google.com/protocol-buffers/).
 
 ## Data transmission format from application to server
