@@ -89,16 +89,15 @@ Welcome to the berlin_hackathon wiki!
 | 62 | Good morning! |
 | 63 | Hello! |
 | 64 | Hey |
-| 65 | You are |
 | 66 | You are |
 | 67 | Yeah |
-| 68 | I got it.
+| 68 | I got it. |
 | 69 | No, it's okay |
 | 70 | I do not care | 
 | 71 | Easy |
 | 72 | I guess we have no choice |
 | 73 | This time only |
-| 74 | I see,
+| 74 | I see |
 | 75 | What is it? |
 | 76 | What? |
 | 77 | Is that so? | 
@@ -115,24 +114,13 @@ Welcome to the berlin_hackathon wiki!
 | 88 | Ugh |
 | 89 | gulp (squeeze your nose) |
 | 90 | boohoo |
-| 91 | |
 | 92 | cash |
 | 93 | Kya |
 | 94 | Mutsu |
-| 95 | Breathing sound |
-| 96 | |
-| 97 | Breathing sound |
 | 98 | Woa |
-| 99 | Wow! |
-| 100 | Wow! |
 | 101 | Wow! |
-| 102 | breathing sound |
-| 103 | |
-| 104 | |
 | 105 | No! |
 | 106 | Nooooooooo! |
-| 107 | |
-| 108 | |
 | 109 | Huh |
 | 110 | Huh? |
 | 111 | What? |
@@ -143,28 +131,7 @@ Welcome to the berlin_hackathon wiki!
 | 116 | Ah ... |
 | 117 | Wow! |
 | 118 | Oh ... |
-| 119 | |
-| 120 | |
-| 121 | |
-| 122 | |
-| 123 | |
-| 124 | |
-| 125 | |
-| 126 | |
-| 127 | |
-| 128 | |
-| 129 | |
-| 130 | |
-| 131 | |
-| 132 | |
-| 133 | |
-| 134 | |
-| 135 | Ha |
-| 136 | |
-| 137 | |
-| 138 | |
 | 139 | Ha ... | 
-| 140 | Breathing |
 | 141 | What? |
 | 142 | I'm happy |
 | 143 | Yeah |
@@ -184,7 +151,6 @@ Welcome to the berlin_hackathon wiki!
 | 157 | Awesome! |
 | 158 | It's embarrassing! | 
 | 159 | It's embarrassing |
-| 160 | |
 | 161 | I expect it! |
 | 162 | I'm looking forward to it |
 | 163 | Please! |
@@ -195,8 +161,6 @@ Welcome to the berlin_hackathon wiki!
 | 168 | Is not that stupid? |
 | 169 | Is that so? |
 | 170 | Hey ー |
-| 171 | |
-| 172 | |
 | 173 | I am interested! |
 | 174 | It will be fun! |
 | 175 | Tell me ~! |
@@ -261,7 +225,6 @@ Welcome to the berlin_hackathon wiki!
 | 238 | It's already morning |
 | 239 | It's still morning |
 | 240 | Well, what blood type do you think? |
-| 241 | |
 | 242 | Do I look tidy? |
 | 243 | What? Do I look I am selfish? |
 | 244 | Do I look I am easy going? |
