@@ -11,7 +11,7 @@ Welcome to the berlin_hackathon wiki!
 | 1 | Move | Move (target designation) |CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
 | 2 | LookAt | LookAt (target specification) | Target specification: [Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
 | 10 | Attention | Attention (target designation, moving area) | target specification: [Camera], moving area: [Body, Head, Eye] |
-|16|Reset Attention|ResetAttention()||
+|16|Reset Attention|ResetAttention()| Stop attention |
 |17|Wait|Wait(int)|Wait for the specified milliseconds. Actions executed before waiting are executed even while waiting.|
 | 11 | Facial | Facial ([id](#list-of-facial-expressions), 90, 5000) | Argument 1 [facial expression ID](#list-of-facial-expressions)<br /> Argument 2 Blend amount is 0 to 100<br />Argument 3 duration (time in milliseconds) |
 | 8 | Emotional value change | EmotionChange ([id](#list-of-emotion), 30) |Increase or decrease specific emotional values. <br />Argument 1 [Emotion ID](#list-of-emotion)<br />Argument 2 Increase / decrease amount [-100 to 100]|
