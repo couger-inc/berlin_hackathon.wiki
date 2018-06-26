@@ -12,7 +12,7 @@ Welcome to the berlin_hackathon wiki!
 | 2 | LookAt | LookAt (target specification) | Target specification: [Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
 | 10 | Attention (target designation, moving area) | target specification: [Camera], moving area: [Body, Head, Eye] |
 |16|Reset Attention|ResetAttention()||
-|17|Wait|Wait(int)|指定したミリ秒待機します。待機前に実行されたアクションは待機中も実行されます。|
+|17|Wait|Wait(int)|Wait for the specified milliseconds. Actions executed before waiting are executed even while waiting.|
 | 11 | Facial | Facial ([id](#list-of-facial-expressions), 90, 5000) | Blend amount is 0 to 100 / milliseconds |
 | 8 | Emotional value change | EmotionChange ([id](#list-of-emotion), 30) ||
 | 7 | Behavior cue clear | QueueClear () ||
