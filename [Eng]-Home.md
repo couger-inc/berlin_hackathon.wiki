@@ -7,7 +7,7 @@ Welcome to the berlin_hackathon wiki!
 |Action ID| Type | Description | Remarks |
 |:---|:---|:---|:---|
 | 21 | Play motion |Motion([id](#motion-list))|id: motion data of [specified ID](#motion-list)|
-| 20 | Speech ([id](#audio-data-list) or string) | id: voice data and dialogue text of [specified ID](#audio-data-list), string: dialogue text |
+| 20 | Voice |Speech ([id](#audio-data-list) or string) | id: voice data and dialogue text of [specified ID](#audio-data-list), string: dialogue text |
 | 1 | Move | Move (target designation) |CameraFrontBustup, CameraFrontBody, CameraOut] possible by referring to the following specifications |
 | 2 | LookAt | LookAt (target specification) | Target specification: [Camera, CameraInvert] (turning direction of 180 degree transfer not yet) |
 | 10 | Attention (target designation, moving area) | target specification: [Camera], moving area: [Body, Head, Eye] |
