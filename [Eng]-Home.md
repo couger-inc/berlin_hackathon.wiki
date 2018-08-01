@@ -418,7 +418,8 @@ Welcome to the berlin_hackathon wiki!
 
 |type|sense|detail|
 |:---|:---|:---|
-|Audio|rachel|名前呼び系Audio|hey|呼びかけ系|
+|Audio|rachel|名前呼び系|
+|Audio|hey|呼びかけ系|
 |Audio|goodmorning|おはよう系|
 |Audio|hello|こんにちは系|
 |Audio|goodevening|こんばんは系|
